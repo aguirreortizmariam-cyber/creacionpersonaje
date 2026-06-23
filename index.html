@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Princesa • Proceso de Creación</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --rosa: #f8c1d4;
+            --rosa-oscuro: #e89ab8;
+            --rosa-suave: #f4a8c4;
+            --rosa-fuerte: #d96b9e;
+            --beige: #f5e8d3;
+            --blanco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: linear-gradient(to bottom, #fdf4f8, #f8e9f0);
+            color: #444;
+            min-height: 100vh;
+        }
+
+        .main-container {
+            display: grid;
+            grid-template-columns: 280px 1fr 280px;
+            min-height: 100vh;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        /* COLUMNA IZQUIERDA */
+        .col-left {
+            background: var(--rosa-oscuro);
+            color: white;
+            padding: 2rem 1.5rem;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+        .nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.7rem;
+            text-align: center;
+            margin-bottom: 2.2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .nav-item {
+            display: block;
+            padding: 14px 20px;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            margin-bottom: 8px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .nav-item:hover,
+        .nav-item.active {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateX(8px);
+        }
+
+        /* CONTENIDO CENTRAL */
+        .col-center {
+            padding: 3rem 4rem;
+            background: white;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.9rem;
+            color: var(--rosa-oscuro);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.2rem;
+            color: var(--rosa);
+            font-weight: 400;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            color: #333;
+        }
+
+        .doc-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(233, 154, 184, 0.15);
+            margin-bottom: 4rem;
+        }
+
+        .pdf-wrapper {
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #f0d0e0;
+        }
+
+        /* COLUMNA DERECHA */
+        .col-right {
+            background: var(--rosa-suave);
+            padding: 2rem 1.5rem;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+        .phases-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--rosa-fuerte);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .phase-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-bottom: 6px;
+            transition: 0.3s;
+        }
+
+        .phase-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .phase-dot {
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+        }
+
+        footer {
+            grid-column: 1 / -1;
+            background: var(--rosa-oscuro);
+            color: white;
+            text-align: center;
+            padding: 2.5rem;
+        }
+
+        .footer-heart {
+            color: #ffb3d1;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- COLUMNA IZQUIERDA -->
+        <aside class="col-left">
+            <div class="nav-title">Proceso</div>
+            <nav>
+                <a href="#investigacion" class="nav-item active" data-section="investigacion">Referentes</a>
+                <a href="#brief" class="nav-item" data-section="brief">Formulario</a>
+                <a href="#concepto_grafico" class="nav-item" data-section="concepto_grafico">Concepto Gráfico</a>
+                <a href="#idea" class="nav-item" data-section="idea">Idea</a>
+                <a href="#sketch" class="nav-item" data-section="sketch">Sketch</a>
+                <a href="#wireframes" class="nav-item" data-section="wireframes">Wireframe</a>
+                <a href="#mockup" class="nav-item" data-section="mockup">Mockup</a>
+                <a href="#prototipos" class="nav-item" data-section="prototipos">Prototipo</a>
+            </nav>
+        </aside>
+
+        <!-- CONTENIDO CENTRAL -->
+        <main class="col-center">
+
+            <div class="header">
+                <h1>Princesa • Proceso de Creación</h1>
+            </div>
+
+            <!-- 01 INVESTIGACIÓN -->
+            <section class="doc-section" id="investigacion">
+                <div class="section-header">
+                    <span class="section-number">01</span>
+                    <h2 class="section-title">Investigación</h2>
+                </div>
+                <div class="doc-card">
+                    <div class="pdf-wrapper">
+                        <iframe src="investigacion.pdf" width="100%" height="720px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 02 BRIEF -->
+            <section class="doc-section" id="brief">
+                <div class="section-header">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">Brief / Formulario</h2>
+                </div>
+                <div class="doc-card">
+                    <div class="pdf-wrapper">
+                        <iframe src="brief.pdf" width="100%" height="720px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 03 CONCEPTO GRÁFICO -->
+            <section class="doc-section" id="concepto_grafico">
+                <div class="section-header">
+                    <span class="section-number">03</span>
+                    <h2 class="section-title">Concepto Gráfico</h2>
+                </div>
+                <div class="doc-card">
+                    <div class="pdf-wrapper">
+                        <iframe src="concepto grafico.pdf" width="100%" height="720px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 04 IDEA -->
+            <section class="doc-section" id="idea">
+                <div class="section-header">
+                    <span class="section-number">04</span>
+                    <h2 class="section-title">Idea</h2>
+                </div>
+                <div class="doc-card"
+                    style="background: linear-gradient(135deg, var(--rosa), var(--rosa-oscuro)); color: white; text-align: center; padding: 4rem 2rem;">
+                    <h3 style="font-size: 2.1rem; margin-bottom: 2rem;">Presentación de la Idea</h3>
+                    <audio controls style="width: 85%;">
+                        <source src="tu-audio.mp3" type="audio/mpeg">
+                        Tu navegador no soporta audio.
+                    </audio>
+                </div>
+            </section>
+
+            <!-- 05 SKETCH -->
+            <section class="doc-section" id="sketch">
+                <div class="section-header">
+                    <span class="section-number">05</span>
+                    <h2 class="section-title">Sketch</h2>
+                </div>
+                <div class="doc-card">
+                    <div class="pdf-wrapper">
+                        <iframe src="sketch.pdf" width="100%" height="720px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 06 WIREFRAMES -->
+            <section class="doc-section" id="wireframes">
+                <div class="section-header">
+                    <span class="section-number">06</span>
+                    <h2 class="section-title">Wireframe</h2>
+                </div>
+                <div class="doc-card">
+                    <div class="pdf-wrapper">
+                        <iframe src="wireframe (2).pdf" width="100%" height="720px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 07 MOCKUP -->
+            <section class="doc-section" id="mockup">
+                <div class="section-header">
+                    <span class="section-number">07</span>
+                    <h2 class="section-title">Mockup</h2>
+                </div>
+                <div class="doc-card">
+                    <div class="pdf-wrapper">
+                        <iframe src="mockup.pdf" width="100%" height="720px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 08 PROTOTIPOS -->
+            <section class="doc-section" id="prototipos">
+                <div class="section-header">
+                    <span class="section-number">08</span>
+                    <h2 class="section-title">Prototipo</h2>
+                </div>
+                <div class="doc-card">
+                    <div class="pdf-wrapper">
+                        <iframe src="prototipos.pdf" width="100%" height="720px" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <p>© 2025 Maridesing • Hecho con <span class="footer-heart">♥</span> en Bogotá</p>
+            </footer>
+
+        </main>
+
+        <!-- COLUMNA DERECHA -->
+        <aside class="col-right">
+            <div class="phases-title">Fases del Proyecto</div>
+            <nav>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Exploración Visual</a>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Recolección de Info</a>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Planteamiento de Idea</a>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Concepto Creativo</a>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Producción</a>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Post-producción</a>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Prototipado</a>
+                <a href="#" class="phase-item"><span class="phase-dot"></span> Proyecto Terminado</a>
+            </nav>
+        </aside>
+
+    </div>
+
+    <script>
+        // Scroll suave + Active link
+        const navLinks = document.querySelectorAll('.nav-item');
+        const sections = document.querySelectorAll('.doc-section');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                // Remover active de todos
+                navLinks.forEach(l => l.classList.remove('active'));
+                // Activar el clickeado
+                link.classList.add('active');
+            });
+        });
+
+        // Detectar sección visible
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
